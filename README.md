@@ -142,8 +142,7 @@ so we report ranking and precision-recall metrics, not accuracy.
 **How the model was chosen.** Six models ran a fair race on the same time-ordered folds with the same metric
 (PR-AUC), each with its standard settings and a small tuned grid (the "horse race" of Data Science Fundamentals, an
 additional HSG course whose lectures Simon attended and whose methods we use where they solve a problem of ours): always the average rate, logistic regression, a decision tree, a random forest, k-nearest neighbours and
-gradient boosting. Gradient boosting scored best (validation PR-AUC 0.211), but the random forest is practically tied (0.210, within the spread across the folds); logistic regression (0.192), KNN (0.190) and a single tree (0.187) are behind, and all beat the baseline (0.109). We keep boosting, which also carries the calibration and the per-trial explanations. The race is on the model page ("Which model won?"). The ten questions of the course's prediction protocol are answered one by
-one in [`docs/PREDICTION_PROTOCOL.md`](docs/PREDICTION_PROTOCOL.md).
+gradient boosting. Gradient boosting scored best (validation PR-AUC 0.211), but the random forest is practically tied (0.210, within the spread across the folds); logistic regression (0.192), KNN (0.190) and a single tree (0.187) are behind, and all beat the baseline (0.109). We keep boosting, which also carries the calibration and the per-trial explanations. The race is on the model page ("Which model won?").
 
 ## Project layout
 
@@ -198,12 +197,7 @@ output was checked and what worked and what did not, is in [`docs/AI_USE.md`](do
 
 ## Sources and credits
 
-- **Data:** ClinicalTrials.gov API v2, U.S. National Library of Medicine, https://clinicaltrials.gov/data-api/api.
-  Trial records are public; this project is not endorsed by the NLM.
-- **Libraries:** pandas, NumPy, scikit-learn, Streamlit, Plotly, requests, joblib, PyArrow, Matplotlib, pytest.
-- **Fonts:** Bricolage Grotesque and IBM Plex Sans, SIL Open Font License, from Google Fonts (`app/static/fonts/`).
-- **Prior work:** the four papers cited under "The problem" [1]-[4].
-- **AI:** Claude Code and Claude (Anthropic), see "Use of AI".
+Data, libraries, tools, fonts, prior work and AI: see [`docs/HILFSMITTELVERZEICHNIS.md`](docs/HILFSMITTELVERZEICHNIS.md).
 
 ## Limitations
 
