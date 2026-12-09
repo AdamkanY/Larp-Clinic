@@ -249,16 +249,6 @@ Written from the repository history.
   that nothing but the style had changed.
 - Say in the project from the start which parts are AI-written, instead of measuring it at the end.
 
-**What AI could do next for Trial-Radar** (ideas, none of them built)
-
-- Refresh the data and the saved example trials on a schedule and flag when the model's error grows, because new
-  trials end and the years we tested on keep changing.
-- Explain a score to a non-expert in a few plain sentences, based on the drivers the model already computes. It must
-  keep saying "a pattern, not a cause".
-- Help a sponsor to compare design options and read the trade-offs, with the same leakage rules as the model.
-- Use the text of the eligibility criteria, which we now only count by length, as an extra input, and test whether
-  it beats the 0.71 under the same time-ordered protocol.
-
 ## 6. List of aids (for the video slide and the declaration of authorship)
 
 **AI tools**
