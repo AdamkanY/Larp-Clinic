@@ -33,17 +33,17 @@ zoom, window 1440 px wide), then the voices over it. Rehearse once with a stopwa
 | 2:10-2:35 | Adam | Demo: How the model works, ROC-AUC tile, then move the review slider to 20% | "We trained gradient boosting, tuned it with cross-validation and calibrated it so the percentages are honest. We test on trials that started after every training trial. ROC-AUC is 0.71. In practice: if you review the riskiest 20% of trials, you find 42% of all stopped ones, twice as many as by chance. It is a ranking tool, not a crystal ball." (62 words) |
 | 2:35-2:50 | Raphael | Demo: the game, one round | "And you can play against the model: two trials, one was stopped. On two thousand pairs the model is right two times out of three. Can you beat it?" (30 words) |
 | 2:50-3:00 | Matteo | A source file in the editor, docstring and comments in view (for example `src/features.py`) | "Every file starts with a docstring that cites the AI, every function says what goes in and what comes out, and every block has a comment. A script checks this format." (30 words) |
-| 3:00-3:22 | Dominic | Slide: contribution matrix (`docs/CONTRIBUTIONS.md`), picture for about 3 seconds | "We split the work along the path of the data. Simon built the pipeline, because everything depends on it. Adam owned the model, Dominic the evaluation and the explanations, Matteo the app that brings it together, Raphael the charts, the game and this video. Each owner answers for their own part." (50 words) **[team]** add one honest sentence about what was hard in the teamwork. |
+| 3:00-3:22 | Dominic | Slide: contribution matrix (`docs/CONTRIBUTIONS.md`), picture for about 3 seconds | "Simon led the problem and the data, Adam the model, Matteo the visualisations, Raphael the interactivity and this video, and Dominic and Matteo the code and its documentation. The teamwork we shared. Each lead answers for their own part." (39 words) **[team]** add one honest sentence about what was hard in the teamwork. |
 | 3:22-3:47 | Dominic | Slide: AI use and list of aids (`docs/AI_USE.md`, section 6), picture for about 3 seconds | "Most of the code was written with Claude Code. We set the rules, checked and corrected the output, and wrote some simple parts ourselves; they are listed in our AI record. Written rules and tests worked best. Unchecked wording and a wrong deadline did not. Next time we keep the prompt log from day one and let scripts check the AI's work." (60 words) **[team]** adjust to your real experience, name the parts written by hand. |
 | 3:47-3:52 | all / Matteo | Home page, team names | "Thank you. Trial-Radar: know the risk before the trial starts." (10 words) |
 
 ## Slides to prepare
 
 1. Data flow (Simon's part): API → 162,457 trials (2008-2019) → design-time features only → model → app.
-2. Contribution matrix: the table from `docs/CONTRIBUTIONS.md`, readable at full screen. Add the "lead / contributor"
-   meaning and, per person, one line on why they took their area.
+2. Contribution matrix: the table from `docs/CONTRIBUTIONS.md`, readable at full screen. Use the team's slide
+   `docs/contribution_matrix.jpg` (lead / support / shared).
 3. AI use and list of aids: tools and models, share of AI-generated code, how it was checked, what worked and what not,
-   what we wrote by hand, what we do next time (from `docs/AI_USE.md`, sections 1, 2, 3.7, 5 and 6).
+   what we wrote by hand, what we do next time (from `docs/AI_USE.md`, sections 1, 2, 3.6, 5 and 6).
 4. Code shot: a file with the docstring and comments readable (not a slide, a screen recording of the editor).
 
 ## Before uploading

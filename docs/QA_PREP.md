@@ -50,7 +50,7 @@ Clearly better than guessing, far from certain. The 10% of test trials it rated 
 time, 2.4 times the average; the safest 10%: 3%. If you review the riskiest 20% of trials first you find 42% of all
 stopped trials (random picking: 20%). But most "red" trials still finish.
 
-## Model questions (Adam leads, Dominic backs up)
+## Model questions (Adam leads, Simon backs up)
 
 **8. Which model, and why that one?**
 Gradient boosting (`HistGradientBoostingClassifier` from scikit-learn): many small decision trees, each one
@@ -115,7 +115,7 @@ By permutation importance (shuffle one feature in the test data and see how much
 healthy volunteers are accepted, the length of the eligibility criteria, the age limits, the phase and whether a drug
 is tested.
 
-## App questions (Matteo leads)
+## App questions (Raphael leads, Matteo backs up)
 
 **17. Why Streamlit, and how does it work?**
 Streamlit turns a Python script into a web page. On every click or input the whole script runs again from top to
@@ -235,4 +235,4 @@ change made no difference to how the app behaves.) The entries inside are tuples
 Every Python file starts with a docstring that cites the AI, every function carries the comment "AI use: written
 with Claude Code" under its docstring (the team removes it from the functions it rewrites by hand), and
 `docs/AI_USE.md` has the share of AI-written lines per file (`tools/ai_provenance.py`), the prompts, and the list of the simple parts the team wrote by hand (section
-3.7, filled in by the team).
+3.6, filled in by the team).

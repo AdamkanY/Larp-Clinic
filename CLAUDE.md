@@ -10,8 +10,9 @@ historical trials was terminated, scored against the model.
 Supervisor grading priorities (Dominik Buchegger): a **working ML model**, **real user interactivity**,
 **plenty of visualisations**.
 
-Team: Adam Kanouni (ML model), Simon Seidl (data pipeline), Dominic Haibach (evaluation & explainability),
-Matteo Kaufmann (app & UX), Raphael Schmid (visuals, game, video).
+Team (leads, see `docs/CONTRIBUTIONS.md`): Adam Kanouni (ML model), Simon Seidl (problem and idea, API and data),
+Dominic Haibach (code and documentation), Matteo Kaufmann (visualisations, code and documentation), Raphael Schmid
+(interactivity, video).
 
 Deadlines (course slides "Deliverables and their presentation"):
 
@@ -74,7 +75,7 @@ Every folder has its own `CLAUDE.md` with a file table. Read it before editing i
 | Nov 23 | Course alignment (branch `course-alignment`, PR #23) | Done: time-ordered CV (`TimeSeriesSplit`) for tuning, threshold and ablations, models retrained; horse race of six models (`src/horse_race.py`, tab "Which model won?"); cost-based yes/no line with confusion matrix on the model page; "Which single change lowers the estimate?" wording (prediction, not cause); `docs/PREDICTION_PROTOCOL.md` (DSF prediction protocol) |
 | Nov 23 | SQL database (in PR #23) | Done: `src/database.py` builds `data/processed/trials.db` (tables `trials` and `trial_conditions`, keys, first normal form); the Explore page reads its numbers with SQL (WHERE with `?` parameters, COUNT / AVG, GROUP BY, JOIN) and shows the queries in an "Under the hood" box |
 | Nov 23 | Test-year tilt check (branch `tilt-check`) | Done (merged 2026-11-26): running trials per start year counted on ClinicalTrials.gov (`src/open_trials.py`, `data/processed/open_trials_by_year.csv`); the model page shows that they explain about half of the 2017-2019 gap |
-| Nov 26 | Lecturer feedback | Done: docstrings and comments in the lecturer's format (PR #27); grading documents: README choices and papers tables, matrix with a why per person, AI record and list of aids, video script, offline snapshot saved (PR #28, #30); four more Explore charts (PR #29); open: team placeholders, the simple parts written by hand, Cloud redeploy |
+| Nov 26 | Lecturer feedback | Done: docstrings and comments in the lecturer's format (PR #27); grading documents: README choices and papers tables, contribution matrix, AI record and list of aids, video script, offline snapshot saved (PR #28, #30); four more Explore charts (PR #29); open: team placeholders, the simple parts written by hand, Cloud redeploy |
 | Dec 6 | Feature freeze | Not started |
 | Dec 8 | Final code + video recorded (own voices, at most 4:00) | Not started |
 | Dec 9 | Canvas upload (hard deadline Dec 10, 23:59) | Not started |
@@ -98,7 +99,7 @@ Update the status column when a milestone moves.
   empty line, `Input:` (what comes in, "none." if nothing), an empty line, `Output:` (what comes back). Check with
   the script described in `tools/CLAUDE.md`. Under the docstring of every function stands the comment
   `# AI use: written with Claude Code (Anthropic), see docs/AI_USE.md`; remove it only from a function the team
-  rewrote by hand, and list that function in `docs/AI_USE.md` section 3.7.
+  rewrote by hand, and list that function in `docs/AI_USE.md` section 3.6.
 - Comments: a short comment before every logical block (what it does and why), not only docstrings; every import says
   what the library is for.
 

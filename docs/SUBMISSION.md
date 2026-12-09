@@ -64,14 +64,14 @@ Then switch off Wi-Fi and open "Find a trial": the saved example trials must app
 
 - [ ] **AI use declared and cited.** Every Python file starts on line 1 with the "AI use" docstring
       (`python tools/ai_provenance.py --check`), `docs/AI_USE.md` is complete (no **[team]** left, including the list
-      of the simple parts the team wrote by hand in section 3.7) and its table is re-measured
+      of the simple parts the team wrote by hand in section 3.6) and its table is re-measured
       (`python tools/ai_provenance.py`).
 - [ ] **Docstring format.** `python tools/check_docstrings.py` passes: every function has a summary, an `Input:` and
       an `Output:` paragraph.
 - [ ] **AI on the list of aids in the video** (slide from `docs/AI_USE.md`, section 6).
 - [ ] **Other people's work cited.** Data source, libraries, fonts and the four papers are in the README
       ("Sources and credits" and "The problem").
-- [ ] **Contribution matrix complete** (`docs/CONTRIBUTIONS.md`, no **?** left) and shown in the video.
+- [ ] **Contribution matrix complete** (`docs/CONTRIBUTIONS.md`) and shown in the video.
 - [ ] **Saved example trials** for the offline fallback: `data/examples/ongoing_trials.json` was saved and committed
       on 2026-11-26 (28 trials). Check that it is in the zip, and re-run `python src/save_examples.py` while online
       shortly before the Q&A so the date is recent.
