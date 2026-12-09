@@ -1,4 +1,4 @@
-"""AI use: written with the help of Claude Code (Anthropic) as a coding assistant. What the AI was asked, the share of AI-written lines per file and what the team did by hand are recorded in docs/AI_USE.md.
+"""AI use: written with the help of Claude Code (Anthropic) as a coding assistant. What the AI was asked, the share of AI-written lines per file and how the team checked the output are recorded in docs/AI_USE.md.
 
 Save a few real ongoing trials, so the page "Find a trial" still has something to show without internet.
 
@@ -25,7 +25,7 @@ from api_client import BASE_URL, EXAMPLES_PATH, ONGOING
 
 # ---- 2. Settings ----
 SEARCHES = ["breast cancer", "diabetes", "asthma", "depression", "COVID-19"]  # the example buttons of the page
-PER_SEARCH = 6  # 30 trials in all: enough for a demo and small enough to commit (well under 1 MB)
+PER_SEARCH = 6  # up to 30 trials (a trial found twice is saved once): enough for a demo, small enough to commit
 TIMEOUT = 30  # seconds we wait for an answer
 
 
