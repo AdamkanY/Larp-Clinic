@@ -1,13 +1,5 @@
 # Use of AI in Trial-Radar
 
-The course allows generative AI for code if it is cited and quoted in the source code (slides "On the Use of AI in
-the project"; HSG rules on AI use, citations and the declaration of authorship, applied to source code). This file is
-that record. Every source file points here in its first lines ("AI use: ...").
-
-> **Status.** The facts come from the repository (git history, measurements, test runs); the team has confirmed the
-> reflection and the drafts in section 5. One place is still open and marked **[team]**: the list of the functions the
-> team wrote by hand (section 3.6). Fill it, then delete this box.
-
 ## 1. Tools
 
 | Tool | Provider | Models | Used for |
