@@ -198,11 +198,16 @@ output was checked and what worked and what did not, is in [`docs/AI_USE.md`](do
 
 ## Sources and credits
 
+This is our list of aids (Hilfsmittelverzeichnis) for the declaration of authorship.
+
+
 - **Data:** ClinicalTrials.gov API v2, U.S. National Library of Medicine, https://clinicaltrials.gov/data-api/api.
   Trial records are public; this project is not endorsed by the NLM.
 - **Libraries:** pandas, NumPy, scikit-learn, Streamlit, Plotly, requests, joblib, PyArrow, Matplotlib, pytest.
 - **Fonts:** Bricolage Grotesque and IBM Plex Sans, SIL Open Font License, from Google Fonts (`app/static/fonts/`).
 - **Prior work:** the four papers cited under "The problem" [1]-[4].
+- **Tools:** Git and GitHub, GitHub Desktop, Visual Studio Code, Streamlit Community Cloud, SQLite.
+- **Course material:** slides and exercises of the Computer Science and the Data Science Fundamentals courses.
 - **AI:** Claude Code and Claude (Anthropic), see "Use of AI".
 
 ## Limitations

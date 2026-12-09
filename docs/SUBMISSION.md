@@ -33,7 +33,7 @@ Authorship") and the grading scheme. One person uploads; everyone checks this li
    and no signature line, so there is nothing to fill in. Upload the PDF unchanged next to the video and the zip, and
    keep it in the zip as well. If the HSG publishes a newer version, use that one.
 
-   The declaration refers to a **list of the aids used** (Verzeichnis): that is `docs/AI_USE.md`, section 6. Everyone
+   The declaration refers to a **list of the aids used** (Verzeichnis): that is the section "Sources and credits" in the README. Everyone
    must have read the declaration before the upload, because the upload is their agreement. Check these statements
    against what really happened:
 
@@ -67,7 +67,7 @@ Then switch off Wi-Fi and open "Find a trial": the saved example trials must app
       (`python tools/ai_provenance.py`).
 - [ ] **Docstring format.** `python tools/check_docstrings.py` passes: every function has a summary, an `Input:` and
       an `Output:` paragraph.
-- [ ] **AI on the list of aids in the video** (slide from `docs/AI_USE.md`, section 6).
+- [ ] **AI on the list of aids in the video** (slide from the README, "Sources and credits").
 - [ ] **Other people's work cited.** Data source, libraries, fonts and the four papers are in the README
       ("Sources and credits" and "The problem").
 - [ ] **Contribution matrix complete** (`docs/CONTRIBUTIONS.md`) and shown in the video.

@@ -34,7 +34,7 @@ zoom, window 1440 px wide), then the voices over it. Rehearse once with a stopwa
 | 2:35-2:50 | Raphael | Demo: the game, one round | "And you can play against the model: two trials, one was stopped. On two thousand pairs the model is right two times out of three. Can you beat it?" (30 words) |
 | 2:50-3:00 | Matteo | A source file in the editor, docstring and comments in view (for example `src/features.py`) | "Every file starts with a docstring that cites the AI, every function says what goes in and what comes out, and every block has a comment. A script checks this format." (30 words) |
 | 3:00-3:22 | Dominic | Slide: contribution matrix (`docs/CONTRIBUTIONS.md`), picture for about 3 seconds | "Simon led the problem and the data, Adam the model, Matteo the visualisations, Raphael the interactivity and this video, and Dominic and Matteo the code and its documentation. The teamwork we shared. Each lead answers for their own part." (39 words) **[team]** add one honest sentence about what was hard in the teamwork. |
-| 3:22-3:47 | Dominic | Slide: AI use and list of aids (`docs/AI_USE.md`, section 6), picture for about 3 seconds | "Most of the code was written with Claude Code. We set the rules, checked and corrected the output. Written rules and tests worked best. Unchecked wording and a wrong deadline did not. Next time we keep the prompt log from day one and let scripts check the AI's work." (49 words) **[team]** adjust to your real experience. |
+| 3:22-3:47 | Dominic | Slide: AI use and list of aids (README, "Sources and credits"), picture for about 3 seconds | "Most of the code was written with Claude Code. We set the rules, checked and corrected the output. Written rules and tests worked best. Unchecked wording and a wrong deadline did not. Next time we keep the prompt log from day one and let scripts check the AI's work." (49 words) **[team]** adjust to your real experience. |
 | 3:47-3:52 | all / Matteo | Home page, team names | "Thank you. Trial-Radar: know the risk before the trial starts." (10 words) |
 
 ## Slides to prepare
@@ -43,7 +43,7 @@ zoom, window 1440 px wide), then the voices over it. Rehearse once with a stopwa
 2. Contribution matrix: the table from `docs/CONTRIBUTIONS.md`, readable at full screen. Use the team's slide
    `docs/contribution_matrix.jpg` (lead / support / shared).
 3. AI use and list of aids: tools and models, share of AI-generated code, how it was checked, what worked and what not,
-   what we do next time (from `docs/AI_USE.md`, sections 1, 2, 3.6, 5 and 6).
+   what we do next time (from `docs/AI_USE.md`, sections 1, 2 and 5, and the README, "Sources and credits").
 4. Code shot: a file with the docstring and comments readable (not a slide, a screen recording of the editor).
 
 ## Before uploading
