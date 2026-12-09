@@ -235,4 +235,4 @@ change made no difference to how the app behaves.) The entries inside are tuples
 Every Python file starts with a docstring that cites the AI, every function carries the comment "AI use: written
 with Claude Code" under its docstring (the team removes it from the functions it rewrites by hand), and
 `docs/AI_USE.md` has the share of AI-written lines per file (`tools/ai_provenance.py`), the prompts, and the list of the simple parts the team wrote by hand (section
-3.7, filled in by the team).
+3.6, filled in by the team).

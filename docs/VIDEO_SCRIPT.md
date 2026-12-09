@@ -43,7 +43,7 @@ zoom, window 1440 px wide), then the voices over it. Rehearse once with a stopwa
 2. Contribution matrix: the table from `docs/CONTRIBUTIONS.md`, readable at full screen. Add the "lead / contributor"
    meaning and, per person, one line on why they took their area.
 3. AI use and list of aids: tools and models, share of AI-generated code, how it was checked, what worked and what not,
-   what we wrote by hand, what we do next time (from `docs/AI_USE.md`, sections 1, 2, 3.7, 5 and 6).
+   what we wrote by hand, what we do next time (from `docs/AI_USE.md`, sections 1, 2, 3.6, 5 and 6).
 4. Code shot: a file with the docstring and comments readable (not a slide, a screen recording of the editor).
 
 ## Before uploading
