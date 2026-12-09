@@ -2,8 +2,8 @@
 
 Trial-Radar is the HSG Computer Science group project (English track). It predicts the risk that a clinical
 trial is terminated early, using only information known at the trial's initial design. Data comes from
-ClinicalTrials.gov (API v2, pulled by script). The deliverable is a Streamlit app with five pages where users can (1) search ongoing trials via the
-ClinicalTrials.gov API v2 and see the predicted termination risk and the factors that drive it, (2) enter their own
+ClinicalTrials.gov (API v2, pulled by script). The deliverable is a Streamlit app with five pages where users can
+(1) search ongoing trials via the ClinicalTrials.gov API v2 and see the predicted termination risk and the factors that drive it, (2) enter their own
 trial design and see which single change goes with a lower estimate, (3) explore interactive visualisations of the
 historical data, (4) read how the model works and how far to trust it, and (5) play a game: guess which of two
 historical trials was terminated, scored against the model.
@@ -42,8 +42,9 @@ Streamlit Community Cloud.
 | `docs/` | Only what the course asks for: `CONTRIBUTIONS.md` (contribution matrix, with `contribution_matrix.jpg`), `AI_USE.md` (AI record), `HILFSMITTELVERZEICHNIS.md` (list of aids) and the declaration of authorship `II.A.07_Eigenständigkeitserklärung.pdf` (never edit it). No other files and no `CLAUDE.md` here, because the graders see this folder. | You update the AI record, the matrix or the list of aids. |
 | `tools/` | Developer scripts: `ai_provenance.py` (share of AI-written lines per file, header check) and `check_docstrings.py` (docstring format check). | You update the AI record or commit Python files. |
 
-Every folder except `docs/` has its own `CLAUDE.md` with a file table. Read it before editing in that folder. Who
-in the team did what is recorded in one place only: `docs/CONTRIBUTIONS.md`.
+`src/`, `app/`, `tests/`, `models/`, `notebooks/`, `tools/` and the three folders under `data/` each have their own
+`CLAUDE.md` with a file table. Read it before editing in that folder. Who in the team did what is recorded in one
+place only: `docs/CONTRIBUTIONS.md`.
 
 ## Non-negotiables
 
