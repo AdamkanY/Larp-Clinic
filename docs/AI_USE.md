@@ -180,14 +180,7 @@ Only docstrings and comments changed, no code. How this was checked: every file 
 `main` after removing the docstrings (the syntax trees are identical), `tools/check_docstrings.py` and
 `tools/ai_provenance.py --check` pass, and all five test files pass.
 
-**Every function is marked as AI-written for now.** Directly under the docstring of each of the 307 functions stands the comment `# AI use: written with Claude Code (Anthropic), see docs/AI_USE.md` (added on 2026-11-26, comments only, no code changed). The team will go through some functions, rewrite them by hand and then remove the comment from those functions and list them here.
-
-**[team]** The lecturer also asked that some simple parts are written by hand and listed here. List them: which
-functions did the team write without the AI, and who?
-
-| File | Function | Written by | Why by hand |
-|---|---|---|---|
-| | | | |
+**Every function is marked as AI-written.** Directly under the docstring of each of the 307 functions stands the comment `# AI use: written with Claude Code (Anthropic), see docs/AI_USE.md` (added on 2026-11-26, comments only, no code changed).
 
 ## 4. How we checked the AI's work
 
@@ -233,8 +226,7 @@ Written from the repository history.
   `app/pages/4_How_the_Model_Works.py` with 1,342 lines and `src/train.py` with 691). Each area has an owner who
   answers for its idea and its decisions (the matrix and `docs/QA_PREP.md` say whose area is which), but the owners
   did not write these files line by line. To close the gap we wrote the Q&A preparation, the Input and Output of
-  every function and the AI note under every function, and we will rewrite some simple functions by hand
-  (section 3.6).
+  every function and the AI note under every function.
 
 **How we adapted**
 

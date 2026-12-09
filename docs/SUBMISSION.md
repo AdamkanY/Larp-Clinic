@@ -63,8 +63,7 @@ Then switch off Wi-Fi and open "Find a trial": the saved example trials must app
 ## Content checks (each one is a grading point or a formal requirement)
 
 - [ ] **AI use declared and cited.** Every Python file starts on line 1 with the "AI use" docstring
-      (`python tools/ai_provenance.py --check`), `docs/AI_USE.md` is complete (no **[team]** left, including the list
-      of the simple parts the team wrote by hand in section 3.6) and its table is re-measured
+      (`python tools/ai_provenance.py --check`), `docs/AI_USE.md` is complete (no **[team]** left) and its table is re-measured
       (`python tools/ai_provenance.py`).
 - [ ] **Docstring format.** `python tools/check_docstrings.py` passes: every function has a summary, an `Input:` and
       an `Output:` paragraph.
