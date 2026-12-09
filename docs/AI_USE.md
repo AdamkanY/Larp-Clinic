@@ -14,7 +14,6 @@ that record. Every source file points here in its first lines ("AI use: ...").
 |---|---|---|---|
 | Claude Code (coding agent) | Anthropic | Claude Sonnet 5.5, Claude Opus 5.5 | Writing and changing code, tests and documentation in this repository, running the tests, committing |
 | Claude (chat on claude.ai) | Anthropic | Claude Opus 5.5 | Explaining concepts (Git, APIs, leakage, calibration) to the team, planning, reviewing the project against the grading scheme |
-| No other AI tool | | | Apart from Claude, no AI tool was used in this project (ChatGPT, Copilot, DeepL and similar were not used) |
 
 ## 2. How much of the code comes from the AI
 
@@ -317,7 +316,6 @@ Written from the repository history.
 
 - Claude Code (coding agent) and Claude (chat), Anthropic; models Claude Sonnet 5.5 and Claude Opus 5.5: code
   generation, tests, documentation, explanations, review (see sections 1 to 3)
-- No other AI tools: apart from Claude, no AI tool was used (no ChatGPT, Copilot, DeepL or similar)
 
 **Data**
 
