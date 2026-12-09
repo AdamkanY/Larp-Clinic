@@ -177,10 +177,10 @@ HSG Computer Science group project, supervised by Dominik Buchegger.
 | Member | Role |
 |---|---|
 | Adam Kanouni | ML model |
-| Simon Seidl | Data pipeline |
-| Dominic Haibach | Evaluation and explainability |
-| Matteo Kaufmann | App and UX |
-| Raphael Schmid | Visuals, game, video |
+| Simon Seidl | Problem and idea, API and data |
+| Dominic Haibach | Code and documentation |
+| Matteo Kaufmann | Visualisations, code and documentation |
+| Raphael Schmid | Interactivity, video |
 
 Who did what in detail: [`docs/CONTRIBUTIONS.md`](docs/CONTRIBUTIONS.md).
 

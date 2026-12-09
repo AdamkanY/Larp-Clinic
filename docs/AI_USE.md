@@ -13,7 +13,7 @@ that record. Every source file points here in its first lines ("AI use: ...").
 | Tool | Provider | Models | Used for |
 |---|---|---|---|
 | Claude Code (coding agent) | Anthropic | Claude Sonnet 5.5, Claude Opus 5.5 | Writing and changing code, tests and documentation in this repository, running the tests, committing |
-| Claude (chat on claude.ai) | Anthropic | Claude Opus 5.5 | Explaining concepts (Git, APIs, leakage, calibration) to the team, planning, reviewing the project against the grading scheme |
+| Claude (chat on claude.ai) | Anthropic | Claude Opus 5.5 | Explaining concepts (Git, APIs, leakage, calibration) to the team, planning, reviewing the project against the grading scheme, laying out the team's contribution matrix as an overview (the roles are the team's) |
 
 ## 2. How much of the code comes from the AI
 
@@ -108,7 +108,7 @@ every point calmly, precisely and completely.") Claude then wrote, on this branc
 - block comments in every app page and `src/` module (a script checked that the code itself did not change: the
   syntax tree before and after is identical)
 - the "AI use" header in every source file, `tools/ai_provenance.py` and this file
-- drafts of `docs/CONTRIBUTIONS.md`, `docs/VIDEO_SCRIPT.md` and `docs/SUBMISSION.md`
+- drafts of `docs/VIDEO_SCRIPT.md` and `docs/SUBMISSION.md`
 
 All 41 tests pass on the branch. Pull requests #21 and #22 were merged by Matteo on 2026-11-10.
 
