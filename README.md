@@ -186,7 +186,7 @@ Who did what in detail: [`docs/CONTRIBUTIONS.md`](docs/CONTRIBUTIONS.md).
 ## Use of AI
 
 Most of the code, the tests and the documentation in this repository were generated with **Claude Code**
-(Anthropic; models Claude Sonnet 5.5 and Claude Opus 5.5): 140 of the 189 commits up to 2026-11-26 are AI-assisted,
+(Anthropic; models Claude Sonnet 5.5, Claude Opus 5.5 and Claude Fable 5.2): 140 of the 189 commits up to 2026-11-26 are AI-assisted,
 and in every source file except `app/style.css` at least 85% of the lines were last changed in those commits. The team set the requirements and the rules
 (the `CLAUDE.md` files: label, leakage rules, split, conventions), chose between options, reviewed and tested the
 output and corrected it, and is responsible for the result.
