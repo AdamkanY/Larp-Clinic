@@ -70,7 +70,7 @@ the repository word for word:
 - `CLAUDE.md` (root): project goal, grading priorities, non-negotiables, roadmap, conventions
 - `src/CLAUDE.md`, `app/CLAUDE.md`, `tests/CLAUDE.md`, `models/CLAUDE.md`, `notebooks/CLAUDE.md`,
   `data/raw/CLAUDE.md` (field list with leakage tags), `data/processed/CLAUDE.md`, `data/examples/CLAUDE.md`,
-  `docs/CLAUDE.md`, `tools/CLAUDE.md`
+  `tools/CLAUDE.md`
 
 The first versions were written on 2026-11-03 ("Set up folder structure and CLAUDE.md guides for agents",
 "Claude.md for efficiency gains") and updated with every change, as the root `CLAUDE.md` requires.
@@ -86,13 +86,12 @@ every point calmly, precisely and completely.") Claude then wrote, on this branc
 - the "Who it is for" band on the Home page and "The problem" section with cited prior work in the README
 - three new charts: the two-trait heatmap (Explore), the review-budget gain curve with a slider and the score
   distributions (How the model works), with tests
-- the explanation of the test-year tilt (model page, README) and `docs/QA_PREP.md`
+- the explanation of the test-year tilt (model page, README)
 - the offline fallback for the search (`src/save_examples.py`, `search_examples`) and a fix for records with a null
   phase list, which crashed `summarize`
 - block comments in every app page and `src/` module (a script checked that the code itself did not change: the
   syntax tree before and after is identical)
 - the "AI use" header in every source file, `tools/ai_provenance.py` and this file
-- drafts of `docs/VIDEO_SCRIPT.md` and `docs/SUBMISSION.md`
 
 All 41 tests pass on the branch.
 
@@ -112,8 +111,7 @@ Claude then wrote, on this branch:
   the confusion matrix it leads to (CS course 6.4.2, DSF deck 12)
 - the wording "Which single change lowers the estimate?" instead of "What would lower the risk?" (prediction, not
   cause: DSF deck 01 and the DSF project rules)
-- `docs/PREDICTION_PROTOCOL.md`, `tests/test_model.py`, and updates to the README, `QA_PREP.md` and the `CLAUDE.md`
-  files
+- `tests/test_model.py`, and updates to the README and the `CLAUDE.md` files
 
 Pull request #23 was merged on 2026-11-23.
 
@@ -224,8 +222,8 @@ Written from the repository history.
   offline fallback was written.
 - **Understanding lags behind the code.** The large files were written almost entirely by the AI (for example
   `app/pages/4_How_the_Model_Works.py` with 1,342 lines and `src/train.py` with 691). Each area has an owner who
-  answers for its idea and its decisions (the matrix and `docs/QA_PREP.md` say whose area is which), but the owners
-  did not write these files line by line. To close the gap we wrote the Q&A preparation, the Input and Output of
+  answers for its idea and its decisions (the contribution matrix says whose area is which), but the owners
+  did not write these files line by line. To close the gap we wrote the Input and Output of
   every function and the AI note under every function.
 
 **How we adapted**
