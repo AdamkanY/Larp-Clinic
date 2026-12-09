@@ -110,7 +110,7 @@ every point calmly, precisely and completely.") Claude then wrote, on this branc
 - the "AI use" header in every source file, `tools/ai_provenance.py` and this file
 - drafts of `docs/VIDEO_SCRIPT.md` and `docs/SUBMISSION.md`
 
-All 41 tests pass on the branch. Pull requests #21 and #22 were merged by Matteo on 2026-11-10.
+All 41 tests pass on the branch.
 
 ### 3.3 The session of 2026-11-23 (branch `course-alignment`)
 
@@ -131,7 +131,7 @@ Claude then wrote, on this branch:
 - `docs/PREDICTION_PROTOCOL.md`, `tests/test_model.py`, and updates to the README, `QA_PREP.md` and the `CLAUDE.md`
   files
 
-Pull request #23 was merged by Simon on 2026-11-23; the commits are on his account (simonbse / Simon Seidl), so the session was run by him.
+Pull request #23 was merged on 2026-11-23.
 
 Then Simon asked about the grading criterion "API or database" and, after the explanation, for the database.
 Claude wrote, on the branch `sql-database` (on top of `course-alignment`): `src/database.py` (SQLite file with the
@@ -152,8 +152,7 @@ correct them") for the outdated numbers the review found. Claude changed, on thi
 
 - "42% at 20%" instead of 43% in the video script, the Q&A preparation and the submission checklist (the model was
   retrained on 2026-11-23)
-- the test count (47) and the re-measured table in section 2; the commit counts in the README and in
-  `CONTRIBUTIONS.md`
+- the test count (47) and the re-measured table in section 2; the commit counts in the README
 - the comparison group of "riskier than X%": 95,500 trials that started 2009-2016, not all 114,600 training trials
   (risk card, bar caption, model page, docstrings in `src/predict.py`)
 - `tests/test_pages.py` can be run directly again (`python tests/test_pages.py`)
