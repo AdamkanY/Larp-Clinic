@@ -1,7 +1,7 @@
 # Contribution matrix
 
-Who was how much involved in what (grading criterion 7). The roles are the team's; Claude was used only as a
-tool to lay out this overview.
+Who was how much involved in what (grading criterion 7). We decided the roles and the split of the work
+ourselves; Claude was used only as a tool to lay out this overview.
 
 ![Who did what](contribution_matrix.jpg)
 

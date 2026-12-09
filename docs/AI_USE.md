@@ -13,7 +13,7 @@ that record. Every source file points here in its first lines ("AI use: ...").
 | Tool | Provider | Models | Used for |
 |---|---|---|---|
 | Claude Code (coding agent) | Anthropic | Claude Sonnet 5.5, Claude Opus 5.5 | Writing and changing code, tests and documentation in this repository, running the tests, committing |
-| Claude (chat on claude.ai) | Anthropic | Claude Opus 5.5 | Explaining concepts (Git, APIs, leakage, calibration) to the team, planning, reviewing the project against the grading scheme, laying out the team's contribution matrix as an overview (the roles are the team's) |
+| Claude (chat on claude.ai) | Anthropic | Claude Opus 5.5 | Explaining concepts (Git, APIs, leakage, calibration) to the team, planning, reviewing the project against the grading scheme, laying out the contribution matrix as an overview (the team decided the roles itself) |
 
 ## 2. How much of the code comes from the AI
 
