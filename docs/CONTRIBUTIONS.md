@@ -21,6 +21,6 @@ ourselves; Claude was used only as a tool to lay out this overview.
 
 ## How we organised the work
 
-One lead per area, who decides and answers for it in the Q&A. Work happened on branches and reached `main` through
+Every area has a lead who decides and answers for it in the Q&A (code and documentation has two). Work happened on branches and reached `main` through
 pull requests. The rules (label, leakage, split, conventions) are written in the `CLAUDE.md` files, so everyone worked
 from the same rules.

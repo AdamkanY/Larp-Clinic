@@ -2,9 +2,10 @@
 
 Trial-Radar is the HSG Computer Science group project (English track). It predicts the risk that a clinical
 trial is terminated early, using only information known at the trial's initial design. Data comes from
-ClinicalTrials.gov (API v2, pulled by script). The deliverable is a Streamlit app where users can (1) search ongoing trials via the
-ClinicalTrials.gov API v2 and see the predicted termination risk, (2) see which factors drive each prediction,
-(3) explore interactive visualisations of the historical data, and (4) play a game: guess which of two
+ClinicalTrials.gov (API v2, pulled by script). The deliverable is a Streamlit app with five pages where users can
+(1) search ongoing trials via the ClinicalTrials.gov API v2 and see the predicted termination risk and the factors that drive it, (2) enter their own
+trial design and see which single change goes with a lower estimate, (3) explore interactive visualisations of the
+historical data, (4) read how the model works and how far to trust it, and (5) play a game: guess which of two
 historical trials was terminated, scored against the model.
 
 Supervisor grading priorities (Dominik Buchegger): a **working ML model**, **real user interactivity**,
@@ -21,10 +22,9 @@ Deadlines (course slides "Deliverables and their presentation"):
 - **Fri Dec 11**: the video is shown in our exercise group, followed by a Q&A. Attendance is mandatory for everyone.
 - **Wed Dec 16**: only if we are among the top 3, we present in the lecture.
 
-Internal targets: feature freeze **Dec 6**, final code and video **Dec 8**, upload **Dec 9** (one day of buffer).
-
-Stack: Python, pandas, scikit-learn (possibly LightGBM), SHAP or permutation importance, Streamlit,
-deployed on Streamlit Community Cloud.
+Stack: Python 3.12, pandas, scikit-learn (`HistGradientBoostingClassifier` with isotonic calibration), permutation
+importance and our own per-trial drivers (SHAP was tested and rejected), Plotly, SQLite, Streamlit; deployed on
+Streamlit Community Cloud.
 
 ## Directory map
 
@@ -40,9 +40,11 @@ deployed on Streamlit Community Cloud.
 | `tests/` | Offline tests (`pytest tests`): features (synthetic records), predict, the model protocol (time-ordered folds, horse race verdict), app helpers and the palette, and page tests that open every page in `streamlit.testing` AppTest with `src.api_client` mocked (no network). | You change `src/` or `app/`. |
 | `notebooks/` | Exploration only. Nothing in `src/` or `app/` imports from here. | You explore data or prototype. |
 | `docs/` | Only what the course asks for: `CONTRIBUTIONS.md` (contribution matrix, with `contribution_matrix.jpg`), `AI_USE.md` (AI record), `HILFSMITTELVERZEICHNIS.md` (list of aids) and the declaration of authorship `II.A.07_Eigenständigkeitserklärung.pdf` (never edit it). No other files and no `CLAUDE.md` here, because the graders see this folder. | You update the AI record, the matrix or the list of aids. |
-| `tools/` | Developer scripts: `ai_provenance.py` (share of AI-written lines per file, header check). | You update the AI record before the submission. |
+| `tools/` | Developer scripts: `ai_provenance.py` (share of AI-written lines per file, header check) and `check_docstrings.py` (docstring format check). | You update the AI record or commit Python files. |
 
-Every folder except `docs/` has its own `CLAUDE.md` with a file table. Read it before editing in that folder.
+`src/`, `app/`, `tests/`, `models/`, `notebooks/`, `tools/` and the three folders under `data/` each have their own
+`CLAUDE.md` with a file table. Read it before editing in that folder. Who in the team did what is recorded in one
+place only: `docs/CONTRIBUTIONS.md`.
 
 ## Non-negotiables
 
@@ -67,21 +69,19 @@ Every folder except `docs/` has its own `CLAUDE.md` with a file table. Read it b
 | Date | Milestone | Status |
 |---|---|---|
 | Nov 3 | Repo + data | Done |
-| Nov 10 | EDA + app search | Done (EDA notebook `notebooks/01_eda.ipynb`, Explore dashboard, Find a trial) |
-| Nov 17 | Baseline model | Done (logistic regression baseline and calibrated GBM in `models/`) |
-| Nov 24 | End-to-end app | Done (search with risk, own-trial checker, model explanation) |
-| Dec 1 | Game, what-if sliders, dashboard, deployed | In progress: game, what-if table (design levers only), dashboard and per-trial driver charts done; model v2 (condition categories) tested, not promoted; PRs #15, #18, #19, #20 merged and polished (five pages, one palette, model page with calibration plot, v1 vs v2 and ablations); Cloud deployment tested once by hand, not yet redeployed |
-| Nov 10 | Grading readiness (branch `grading-readiness`) | In review: AI citations in every source file and `AI_USE.md`, block comments, problem statement and cited prior work, new charts (two-trait heatmap, review-budget gain curve with slider, score distributions), test-year tilt explained, contribution matrix and AI reflection drafts (team to complete), video script, Q&A prep, submission checklist, offline fallback for the search |
+| Nov 3-5 | Baseline model, calibrated GBM, the five app pages, game, model v2 | Done (logistic regression baseline and calibrated GBM in `models/`; search with risk, own-trial checker, Explore dashboard, model page, game; model v2 with condition categories tested, not promoted; EDA notebook `notebooks/01_eda.ipynb`) |
+| Nov 10 | Grading readiness (branch `grading-readiness`) | Done: AI citations in every source file and `docs/AI_USE.md`, block comments, problem statement and cited prior work, new charts (two-trait heatmap, review-budget gain curve with slider, score distributions), test-year tilt explained, offline fallback for the search |
 | Nov 23 | Course alignment (branch `course-alignment`, PR #23) | Done: time-ordered CV (`TimeSeriesSplit`) for tuning, threshold and ablations, models retrained; horse race of six models (`src/horse_race.py`, tab "Which model won?"); cost-based yes/no line with confusion matrix on the model page; "Which single change lowers the estimate?" wording (prediction, not cause) |
 | Nov 23 | SQL database (in PR #23) | Done: `src/database.py` builds `data/processed/trials.db` (tables `trials` and `trial_conditions`, keys, first normal form); the Explore page reads its numbers with SQL (WHERE with `?` parameters, COUNT / AVG, GROUP BY, JOIN) and shows the queries in an "Under the hood" box |
-| Nov 23 | Test-year tilt check (branch `tilt-check`) | Done (merged 2026-11-26): running trials per start year counted on ClinicalTrials.gov (`src/open_trials.py`, `data/processed/open_trials_by_year.csv`); the model page shows that they explain about half of the 2017-2019 gap |
-| Nov 26 | Lecturer feedback | Done: docstrings and comments in the lecturer's format (PR #27); grading documents: README choices and papers tables, contribution matrix, AI record and list of aids, video script, offline snapshot saved (PR #28, #30); four more Explore charts (PR #29); open: team placeholders, the simple parts written by hand, Cloud redeploy |
-| Dec 6 | Feature freeze | Not started |
-| Dec 8 | Final code + video recorded (own voices, at most 4:00) | Not started |
-| Dec 9 | Canvas upload (hard deadline Dec 10, 23:59) | Not started |
-| Dec 11 | Video shown in the exercise group + Q&A (everyone present) | Not started |
+| Nov 23 | Simpler code | Done: every Python file rewritten in a plainer style, same behaviour (checked by script) |
+| Nov 23 | Test-year tilt check (branch `tilt-check`) | Done (merged Nov 26): running trials per start year counted on ClinicalTrials.gov (`src/open_trials.py`, `data/processed/open_trials_by_year.csv`); the model page shows that they explain about half of the 2017-2019 gap |
+| Nov 26 | Lecturer feedback | Done: docstrings and comments in the lecturer's format (PR #27), an AI note under every function, four more Explore charts (PR #29), offline snapshot saved, app deployed on Streamlit Community Cloud (address in the README) |
+| Dec 9 | Documents for the submission | Done: `docs/` holds only the contribution matrix, the AI record, the list of aids and the declaration of authorship; README, `CLAUDE.md` files and numbers brought in line with each other |
+| Dec 10, 23:59 | Canvas upload: video, source code as a zip, declaration of authorship | Open |
+| Dec 11 | Video shown in the exercise group + Q&A (everyone present) | Open |
+| Dec 16 | Presentation in the lecture, only if we are among the top 3 | Open |
 
-Update the status column when a milestone moves.
+The video is produced outside this repository. Update the status column when a milestone moves.
 
 ## Conventions
 
