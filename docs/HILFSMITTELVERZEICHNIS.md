@@ -1,6 +1,6 @@
 # Hilfsmittelverzeichnis (list of aids)
 
-The aids we used, as referred to in the declaration of authorship (`docs/II.A.07_Eigenständigkeitserklärung.pdf`).
+The aids we used, as referred to in the declaration of authorship (`docs/II.A.07_DeclarationAuthorship.pdf`).
 How the AI was used in detail is in `docs/AI_USE.md`.
 
 | Aid | Used for | Where in the project |
