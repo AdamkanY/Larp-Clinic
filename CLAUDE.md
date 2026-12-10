@@ -40,6 +40,7 @@ Streamlit Community Cloud.
 | `tests/` | Offline tests (`pytest tests`): features (synthetic records), predict, the model protocol (time-ordered folds, horse race verdict), app helpers and the palette, and page tests that open every page in `streamlit.testing` AppTest with `src.api_client` mocked (no network). | You change `src/` or `app/`. |
 | `notebooks/` | Exploration only. Nothing in `src/` or `app/` imports from here. | You explore data or prototype. |
 | `docs/` | Only what the course asks for: `CONTRIBUTIONS.md` (contribution matrix, with `contribution_matrix.jpg`), `AI_USE.md` (AI record), `HILFSMITTELVERZEICHNIS.md` (list of aids) and the declaration of authorship `II.A.07_Eigenständigkeitserklärung.pdf` (never edit it). No other files and no `CLAUDE.md` here, because the graders see this folder. | You update the AI record, the matrix or the list of aids. |
+| `video/` | `Trial-Radar_Video.mp4`: the final video (3:57) with the contribution matrix at the end. | You replace the video with a new cut. |
 | `tools/` | Developer scripts: `ai_provenance.py` (share of AI-written lines per file, header check) and `check_docstrings.py` (docstring format check). | You update the AI record or commit Python files. |
 
 `src/`, `app/`, `tests/`, `models/`, `notebooks/`, `tools/` and the three folders under `data/` each have their own
